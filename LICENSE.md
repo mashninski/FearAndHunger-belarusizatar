@@ -13,7 +13,7 @@ does not cover the original game text, characters and assets: they remain
 © Miro Haverinen and are not part of this repository or the release archive. The plugin
 stores only hashes of the original lines, not the lines themselves.
 
-Тэрміналогія зверана з «Дапаможніка для перакладчыкаў фэнтэзі» (рабочая вэрсія 0.4, CC BY-SA 4.0):
+Тэрміналогія зверана з «Дапаможніка для перакладчыкаў фэнтэзі» (рабочая версія 0.4, CC BY-SA 4.0):
 https://docs.google.com/document/d/1UXVF6uktrqd1EcK4CvzN9iXP7y7oxuxtvQg0EbRbygg/
 
 ## Шрыфт у рэлізным архіве / Font in the release archive
